@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow - lista zadań</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>TaskFlow</h1>
+      <p class="app__subtitle">Prosta lista zadań na dziś</p>
+    </header>
+
+    <form id="task-form" class="task-form">
+      <input
+        id="task-input"
+        type="text"
+        placeholder="Co masz dziś do zrobienia?"
+        autocomplete="off"
+        maxlength="120"
+      >
+      <button type="submit">Dodaj</button>
+    </form>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <footer class="app__footer">
+      <span id="task-counter">Pozostało: 0 zadań</span>
+      <button id="clear-done" class="link-button" type="button">Usuń zrobione</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
